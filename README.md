@@ -2,19 +2,43 @@
 <img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
 </div>
 
-# Run and deploy your AI Studio app
+# Vitta Hub Landing Page
 
-This contains everything you need to run your app locally.
+Landing page institucional da Vitta Hub, com foco em gestão, tecnologia e marketing, incluindo páginas legais para LGPD e Política de Privacidade.
 
-View your app in AI Studio: https://ai.studio/apps/drive/1gehgl1cNfyUE5gAj44Qb5thBv3EndsVw
+## Visão Geral
 
-## Run Locally
+- SPA em React com roteamento para páginas públicas e legais
+- Design responsivo e otimizado para apresentação institucional
+- Meta tags e dados estruturados configurados no HTML de entrada
 
-**Prerequisites:**  Node.js
+## Stack
 
+- React 19
+- Vite 6
+- React Router DOM 7
+- Tailwind CSS + PostCSS
+- Motion e Lucide React
+- Utilitários: clsx e tailwind-merge
+
+## Requisitos
+
+- Node.js (LTS recomendado)
+
+## Como rodar localmente
 
 1. Install dependencies:
    `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
+2. Run the app:
    `npm run dev`
+
+## Build e preview
+
+- `npm run build`
+- `npm run preview`
+
+## Rotas principais
+
+- `/` página inicial
+- `/lgpd` LGPD e termos de uso
+- `/privacidade` política de privacidade
