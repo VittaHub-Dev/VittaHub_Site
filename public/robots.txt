@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://vittahubgestao.com.br/sitemap.xml
