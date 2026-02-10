@@ -1,5 +1,5 @@
 import { ServiceItem, ValueItem, ProcessItem, TestimonialItem, FaqItem } from './types';
-import { Search, Megaphone, Target, Monitor, Bot, Settings, Layers, Users, Compass } from 'lucide-react';
+import { Search, Megaphone, Target, Monitor, Bot, Settings } from 'lucide-react';
 
 export const VALUES: ValueItem[] = [
   { title: "100%", subtitle: "DE INOVAÇÃO" },
@@ -99,51 +99,7 @@ export const SERVICES: (ServiceItem & { icon: any })[] = [
       ]
     }
   },
-  { 
-    category: "VITTA GESTÃO", 
-    title: "Estruturação Operacional & Autonomia", 
-    description: "Processos claros, time independente, gestor livre.",
-    icon: Layers,
-    details: {
-      longDescription: "Organizamos processos, rotinas e responsabilidades para dar previsibilidade à operação. Reduzimos dependência do gestor e criamos autonomia operacional. A empresa passa a funcionar de forma mais eficiente e estruturada.",
-      features: [
-        "Mapeamento e otimização de processos",
-        "Criação de POPs (Procedimentos Operacionais Padrão)",
-        "Definição de organograma e responsabilidades",
-        "Implementação de ferramentas de gestão"
-      ]
-    }
-  },
-  { 
-    category: "VITTA GESTÃO", 
-    title: "Cultura Organizacional & Gestão de Pessoas", 
-    description: "Pessoas alinhadas, ambiente saudável, entrega alta.",
-    icon: Users,
-    details: {
-      longDescription: "Atuamos no fortalecimento da cultura organizacional por meio de comunicação clara e mediação de conflitos. Criamos ambientes mais justos, saudáveis e produtivos. Pessoas alinhadas entregam mais e geram menos desgaste.",
-      features: [
-        "Diagnóstico de clima organizacional",
-        "Planos de carreira e desenvolvimento (PDI)",
-        "Rituais de cultura e feedback",
-        "Recrutamento e seleção estratégico"
-      ]
-    }
-  },
-  { 
-    category: "VITTA GESTÃO", 
-    title: "Planejamento Estratégico & Bem-estar", 
-    description: "Crescimento com direção, equilíbrio e performance.",
-    icon: Compass,
-    details: {
-      longDescription: "Alinhamos metas, prioridades e pessoas à estratégia do negócio. Estruturamos rotinas e indicadores que sustentam crescimento contínuo. O foco é performance com equilíbrio e visão de longo prazo.",
-      features: [
-        "Definição de OKRs e KPIs",
-        "Planejamento financeiro e orçamentário",
-        "Mentoria para lideranças",
-        "Programas de bem-estar corporativo"
-      ]
-    }
-  },
+  
 ];
 
 export const PROCESS: ProcessItem[] = [

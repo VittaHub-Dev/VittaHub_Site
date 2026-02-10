@@ -236,8 +236,7 @@ const App = () => {
           <Reveal>
             {[
               { id: "VITTA MARKETING", display: "VittaHub - Marketing" },
-              { id: "VITTA TECNOLOGIA", display: "VittaHub - Tecnologia" },
-              { id: "VITTA GESTÃO", display: "VittaHub - Gestão" }
+              { id: "VITTA TECNOLOGIA", display: "VittaHub - Tecnologia" }
             ].map((category, index) => (
               <div key={category.id} className={`relative ${index === 0 ? 'pt-0' : 'pt-12'}`}>
                 {/* Section Title & Divider */}
